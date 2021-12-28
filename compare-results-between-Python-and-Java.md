@@ -1,4 +1,4 @@
-##compare results between Python and Java
+## compare results between Python and Java
 
 Welcome to our the OOP_EX3 wiki! <br />
 
