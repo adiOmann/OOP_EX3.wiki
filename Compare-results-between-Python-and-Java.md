@@ -12,7 +12,7 @@ Welcome to our the OOP_EX3 wiki! <br />
 ![WhatsApp Image 2021-12-28 at 23 04 33](https://user-images.githubusercontent.com/94627698/147607770-bf6b7936-6686-4c4b-8aa9-e79eb1e56840.jpeg)
 
 
-#### Computer specification:
-Processor model: i5 10TH Gen
-Operating system: Windows
+#### Computer specification: <br />
+Processor model: i5 10TH Gen <br />
+Operating system: Windows <br />
 Memory: 16 GB
